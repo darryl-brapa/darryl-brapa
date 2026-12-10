@@ -15,17 +15,17 @@ I am seeking internship and junior-level opportunities in data analysis, enginee
 
 ## Selected computational projects
 
-Explore the original notebooks and research materials through the links below. Dedicated GitHub repositories are planned; these links currently point to the existing portfolio.
+Explore six academic notebooks with documentation and preliminary source-review notes, plus the air-density research overview. Numerical validation and authorized release of laboratory data remain pending.
 
 | Project | Technical focus |
 | --- | --- |
-| [Proper orthogonal decomposition](https://drive.google.com/file/d/12m9AVwwrWYHzwTYam9lFfM89fw1J6h4o/view) | Reduced-order modeling |
-| [Air density estimation and uncertainty](https://drive.google.com/file/d/1DDp8BmwLrJi2BmlgvKIVdYZIvkRCYLar/view) | Environmental data analysis, metrology |
-| [Standard genetic algorithm](https://drive.google.com/file/d/1Q4eA6Ruo5_EquT1lMtey0qDABOcCUhj2/view) | Computational optimization |
-| [Computational cosmology](https://drive.google.com/file/d/1egg0HKDzUef8z3jKS2ccGPjQTjlcEjmn/view) | Numerical physics, cosmic expansion |
-| [Measurement sensitivity coefficients](https://colab.research.google.com/drive/1z34KSO5BSloKzm-8Im6ZA9SCaO5_pN_D) | Sensitivity analysis and uncertainty propagation |
-| [Partial derivatives](https://colab.research.google.com/drive/1BIb1RTTRRqbw70RdLyoUo3Vcs3ZLPd0X) | Computational mathematics |
-| [2048](https://colab.research.google.com/drive/1ImxH7yKUcFJNc0S39liD-Lb6t6nLpk2M) | Programming and algorithmic logic |
+| [Proper orthogonal decomposition](https://github.com/darryl-brapa/proper-orthogonal-decomposition) | Reduced-order modeling |
+| [Air density estimation and uncertainty](https://github.com/darryl-brapa/air-density-uncertainty-analysis) | Environmental data analysis, metrology |
+| [Standard genetic algorithm](https://github.com/darryl-brapa/genetic-algorithm-optimization) | Computational optimization |
+| [Computational cosmology](https://github.com/darryl-brapa/computational-cosmology) | Numerical physics, cosmic expansion |
+| [Measurement sensitivity coefficients](https://github.com/darryl-brapa/measurement-sensitivity-analysis) | Sensitivity analysis and uncertainty propagation |
+| [Partial derivatives](https://github.com/darryl-brapa/symbolic-differentiation) | Computational mathematics |
+| [2048](https://github.com/darryl-brapa/2048-python) | Programming and algorithmic logic |
 
 ## Selected academic research
 
